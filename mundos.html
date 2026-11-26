@@ -1,26 +1,87 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <!-- <link rel="stylesheet" href="https://latex.now.sh/style.min.css" /> -->
-    <link rel="apple-touch-icon" sizes="180x180" href="icones/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="icones/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="icones/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-    <script id="MathJax-script" async
-            src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
-    </script>
-<title>Mundo dos Números</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture notes | Wendell Cunha</title>
+  <link rel="icon" href="Icones/favicon.ico">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
 <body>
-    <!-- Sessão Mundo dos Números -->
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="site-navigation">
+    <a class="site-name" href="index.html">Wendell Cunha</a>
+    <details class="mobile-menu">
+      <summary>Menu</summary>
+      <nav aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="estudos.html">Research</a>
+          <a href="projetos.html" lang="pt-BR">Youtube: O quadro negro</a>
+          <a href="mundos.html" aria-current="page">Lecture notes</a>
+      </nav>
+    </details>
+    <nav class="desktop-menu" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+          <a href="estudos.html">Research</a>
+          <a href="projetos.html" lang="pt-BR">Youtube: O quadro negro</a>
+          <a href="mundos.html" aria-current="page">Lecture notes</a>
+    </nav>
+  </aside>
+  <main id="main" tabindex="-1">
+    <h1>Lecture notes</h1>
+    <p><a href="#original" lang="pt-BR">Versão original em português</a></p>
+    <p>The aim of Mundo dos Números is to communicate mathematics, particularly at the university level.
+      I want to present relatively advanced mathematical concepts in simple terms so that more people can discover the appeal of the Queen of the Sciences.</p>
+
+    <h2>Group theory</h2>
+    <p>A group is a set \(G\) equipped with an operation \(\circ: G \times G \to G\) such that:</p>
+    <ol>
+      <li>For all \(g,h,k \in G\), we have \(g\circ(h \circ k) = (g \circ h)\circ k\) (associativity).</li>
+      <li>There is an element \(e \in G\) such that \(g \circ e = e \circ g = g\) for all \(g \in G\).</li>
+      <li>For each \(g \in G\), there is an element \(g^{-1} \in G\) such that \(g \circ g^{-1} = g^{-1} \circ g = e\).</li>
+    </ol>
+    <p>If, in addition, \(g \circ h = h \circ g\) for every \(h \in G\), the group is called abelian.</p>
+
+    <h2>Topological spaces</h2>
+    <h3>The real line</h3>
+    <p>The real numbers \(\mathbb{R}\) form an abelian group under addition. This is an example of a group of infinite order, meaning that it has infinitely many elements.
+      We write \(|G| = \infty\). The nonzero complex numbers \(\mathbb{C}^{*}\) also form a group under multiplication.
+      We write \((\mathbb{C}^{*}, .)\) for the group together with its operation.</p>
+
+    <h3>Roots of unity</h3>
+    <p>Here is an example of a finite group. Fix \(n \in \mathbb{N}\). An \(n\)th root of unity is a number \(z \in \mathbb{C}\) such that \(z^n = 0\).
+      The set of all roots of unity is a group under multiplication of complex numbers. These numbers take the special form
+      $$z_k = e^{\frac{2k\pi i}{n}}$$
+      with \(k = 0, \ldots, n-1\). In other words, the set of \(n\)th roots of unity is
+      $$\{e^{\frac{2k\pi i}{n}}| k = 0, \ldots, n-1\}$$
+      The elements of this group form a polygon in the complex plane. For \(n=4\), we get the following picture:</p>
+    <img src="Imagens/geogebra-export.png" alt="The four fourth roots of unity in the complex plane" loading="lazy">
+    <iframe class="video" src="https://www.youtube.com/embed/yTq45s-4d-0" title="Video accompanying the roots of unity notes" loading="lazy" allowfullscreen></iframe>
+
+    <h2>Topological spaces</h2>
+    <p>Topological spaces are sets equipped with a structure called a topology. This structure defines continuity and gives us a setting in which to evaluate expressions such as
+      \[\lim_{x \to \infty} e^{\cos(x^2)+1}\].
+      Formalizing this idea takes a little work, so let us start with some quick definitions.</p>
+    <p>A topology on a set \(X\) is a collection \(\tau\) of subsets of \(X\), called open sets, such that:</p>
+    <ol>
+      <li>\(\emptyset\) and \(X\) belong to \(\tau\).</li>
+      <li>For any collection \(\{U_{\lambda}\}_{\lambda \in L}\) with \(U_{\lambda} \in \tau\) for every \(\lambda \in L\), we have \(\bigcup_{\lambda \in \lambda} U_{\lambda} \in \tau\).</li>
+      <li>For any finite collection \(\{U_n\}_{n \in M}\) with \(U_n \in \tau\) for every \(n \in M\), we have \(\bigcap_{n \in M} U_n \in \tau\).</li>
+    </ol>
+    <p>The sets in \(\tau\) are called open sets. A topological space is a set equipped with a topology.</p>
+    <h3>Examples of topological spaces</h3>
+    <h4>The real line again</h4>
+    <p>The topology in this case is the collection of all open intervals. An open interval is a set of the form
+      \((a,b)=\{x \in \mathbb{R}| a \le x \le b\}\).
+      For example, the interval \((0,1)\), arguably the most important interval in mathematics, is the set of all real numbers greater than zero and less than one.</p>
+    <section id="original" class="original" lang="pt-BR" aria-labelledby="original-title">
+      <h2 id="original-title">Versão original em português</h2>
+      <!-- Sessão Mundo dos Números -->
 
     <section class="mundo">
         <div class="sessao-header">
-            <h1 id="mundo">Mundo dos Números</h1>
+            <h3 id="mundo">Mundo dos Números</h3>
         </div>
         <div class="apresentacao">
             <p>
@@ -37,23 +98,25 @@
         <p class="texto-grupos">
             
             Um grupo é um conjunto \(G\) munido de uma operação \(\circ: G \times G \to G\) tal que:
+        </p>
             <ul>
                 <li>i)Para todo \(g,h, k \in G\) temos \(g\circ(h \circ k) = (g \circ h)\circ k\) (Associatividade) </li>
                 <li>ii)Existe um elemento \(e \in G\) tal que \(g \circ e = e \circ g = g\) para todo \(g \in G\).</li>
                 <li>iii)Para cada \(g \in G\) existe um elemento \(g^{-1} \in G\) tal que \(g \circ g^{-1} = g^{-1} \circ g = e\)</li>
             </ul>
 
+        <p>
             Se, além disso, \(g \circ h = h \circ g\) para todo \(h \in G\) então o grupo é dito abeliano. 
         </p>
 
         <h2 class="titulo-textos">Espaços topológicos</h2>
-        <h4>A reta</h4>
+        <h3>A reta</h3>
 O conjunto dos números reais \(\mathbb{R}\) com a operação de soma é um grupo (abeliano). Este é um exemplo de grupo de ordem infinita, ou seja, tem infinitos elementos.
 Escrevemos, assim \(|G| = \infty\).
 Outro conjunto numérico que é um grupo é o conjunto dos números complexos sem o zero \(\mathbb{C}^{*}\) com a operação de produto. Escrevemos
 \((\mathbb{C}^{*}, .)\) para denotar o grupo munido da operação. 
 
-<h4>As raízes da Unidade</h4>
+<h3>As raízes da Unidade</h3>
 Vamos dar agora um exemplo de um grupo finito. Fixe um \(n \in \mathbb{N}\). Uma raiz n-ésima da unidade é um número \(z \in \mathbb{C}\) tal que \(z^n = 0\).
 Temos que o conjunto de todas as raízes da unidade é um grupo (com a operação de produto de números complexos). E o mais legal vêm agora: esses números tem uma forma especial. Eles são da forma
 $$z_k = e^{\frac{2k\pi i}{n}}$$ com \(k = 0, \ldots, n-1\). Ou seja, o conjunto das raízes n- ésimas da unidade é:
@@ -61,11 +124,10 @@ $$\{e^{\frac{2k\pi i}{n}}| k = 0, \ldots, n-1\}$$. Quer mais ? Os elementos dess
 
 
 <p class="imagem-raiz">
-<img src="Imagens/geogebra-export.png" alt="raiz">
+<img src="Imagens/geogebra-export.png" alt="Representação das raízes quartas da unidade no plano complexo">
 
-<iframe width="450" height="300" src="https://www.youtube.com/embed/yTq45s-4d-0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen class="video"></iframe>
+<iframe width="450" height="300" src="https://www.youtube.com/embed/yTq45s-4d-0" title="Vídeo sobre raízes da unidade" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen class="video"></iframe>
 
-</div>
 </p>
 </div>
 </section>
@@ -81,13 +143,13 @@ $$\{e^{\frac{2k\pi i}{n}}| k = 0, \ldots, n-1\}$$. Quer mais ? Os elementos dess
         </p>
         <p>
             Uma topologia para um conjunto \(X\) é uma coleção \(\tau\) de subconjuntos de \(X\), chamados de abertos, tais que:
+        </p>
             <ol>
                 <li>i)\(\emptyset\) e \(X\) \(\in \tau\)</li>
                 <li>ii)Se uma coleção qualquer de conjuntos \(\{U_{\lambda}\}_{\lambda \in L} \in \tau\) para todo \(\lambda \in L\) então \(\bigcup_{\lambda \in \lambda} U_{\lambda} \in \tau\)</li>
                 <li>iii)Se uma coleção finita de conjuntos \(\ \{U_n\}_{n \in M} \in \tau\) para todo \(n \in M\) então \(\bigcap_{n \in M} U_{n} \in \tau\)</li>
 
             </ol>
-        </p>
     
 
     Os conjuntos de \(\tau\) são chamados de Abertos. Um espaço topológico é um conjunto munido de uma topologia
@@ -97,20 +159,11 @@ $$\{e^{\frac{2k\pi i}{n}}| k = 0, \ldots, n-1\}$$. Quer mais ? Os elementos dess
 </div>
 
 </section>
-
-
-
-
-
-
-
-
-
-    
+    </section>
+  </main>
+  <footer>
+    <span>© Wendell Cunha</span>
+    <a href="https://busca-cv-lattes.cnpq.br/curriculo/4145728009638511" lang="pt-BR">Currículo Lattes</a>
+  </footer>
 </body>
-
-</head>
-<div class="return">
-    <a href=".\index.html">Return</a>
-</div>
 </html>
