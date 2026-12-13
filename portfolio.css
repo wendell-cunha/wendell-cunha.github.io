@@ -59,9 +59,15 @@ a { color: var(--link); text-underline-offset: .2em; }
   align-content: end;
   justify-items: start;
   padding: clamp(1.5rem, 6vw, 3rem);
-  background: #18392b;
+  background:
+    linear-gradient(0deg, rgba(7, 7, 17, .95), transparent 57%),
+    #18392b url("Imagens/fundo-matematica.jpg") 65% 46% / cover no-repeat;
   color: white;
   border-radius: .5rem;
+}
+
+@media (max-width: 38rem) {
+  .hero { min-height: min(125vw, 36rem); }
 }
 
 .about-button {
