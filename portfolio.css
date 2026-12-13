@@ -1,4 +1,15 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@font-face {
+  font-family: "Red Hat Text";
+  src: url("fonts/red-hat-text-latin-wght-normal.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Red Hat Display";
+  src: url("fonts/red-hat-display-latin-wght-normal.woff2") format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
 
 :root {
   --paper: #faf8f3;
@@ -7,16 +18,16 @@
   --line: #d8dbd0;
   --link: #345b49;
   --purple: #66378f;
-  --heading-font: Inter, system-ui, sans-serif;
-  --body-font: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
-  --rail-width: 15rem;
+  --heading-font: "Red Hat Display", system-ui, sans-serif;
+  --body-font: "Red Hat Text", sans-serif;
+
 }
 
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
-  padding-right: var(--rail-width);
+
   color: var(--ink);
   background: var(--paper);
   font: 1.125rem/1.7 var(--body-font);
@@ -30,46 +41,69 @@ main, footer {
 main { padding-block: clamp(2rem, 6vw, 5rem) 3rem; }
 section { scroll-margin-top: 5rem; }
 h1, h2, h3, h4 { font-family: var(--heading-font); line-height: 1.2; }
-h1 { font-size: clamp(2.25rem, 6vw, 3.8rem); letter-spacing: -.05em; margin: 0 0 1.2rem; }
+h1 { font-size: clamp(2.25rem, 6vw, 3.8rem); letter-spacing: -.035em; margin: 0 0 1.2rem; }
 h2 { margin-top: 2.2rem; }
 a { color: var(--link); text-underline-offset: .2em; }
 :focus-visible { outline: 3px solid var(--purple); outline-offset: 4px; }
 
 .site-navigation {
-  position: fixed;
-  inset: 0 0 0 auto;
-  width: var(--rail-width);
-  overflow: auto;
-  padding: 2.5rem 1.2rem;
-  border-left: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 7%;
+  border-bottom: 1px solid var(--line);
   background: var(--paper);
-  font: 500 .875rem/1.5 var(--heading-font);
+  font: 500 1rem/1.5 var(--heading-font);
 }
-
+.site-navigation .site-name { font-size: 1.3rem; }
+.desktop-menu { display: flex; gap: .5rem; }
 .site-name { display: inline-block; color: var(--ink); font-weight: 700; text-decoration: none; }
-.desktop-menu { display: grid; gap: .35rem; margin-top: 2rem; }
+
 .site-navigation nav a { padding: .55rem .65rem; border-radius: .3rem; text-decoration: none; }
 .site-navigation nav a:hover { text-decoration: underline; }
 .site-navigation [aria-current="page"] { background: #e6ece3; color: var(--ink); font-weight: 700; }
 .mobile-menu { display: none; }
 
+.home main { width: 100%; padding-top: 0; }
+#about { width: min(100% - 2rem, 47rem); margin: auto; }
 .hero {
-  min-height: clamp(17rem, 48vw, 29rem);
+  min-height: max(31rem, 38vw);
   display: grid;
-  align-content: end;
+  align-content: center;
   justify-items: start;
-  padding: clamp(1.5rem, 6vw, 3rem);
+  padding: 3rem 7%;
   background:
-    linear-gradient(0deg, rgba(7, 7, 17, .95), transparent 57%),
-    #18392b url("Imagens/fundo-matematica.jpg") 65% 46% / cover no-repeat;
+    linear-gradient(90deg, #080811fa, #080811cf 31%, transparent 61%),
+    #090913 url("Imagens/fundo-matematica.jpg") center 41% / cover no-repeat;
   color: white;
-  border-radius: .5rem;
 }
-
-@media (max-width: 38rem) {
-  .hero { min-height: min(125vw, 36rem); }
+.hero h1 { font-size: clamp(2.5rem, 5vw, 5.5rem); margin-bottom: .65rem; }
+.hero p { margin: .1rem 0; font-size: clamp(1.05rem, 1.48vw, 1.6rem); line-height: 1.45; }
+.hero p a { color: inherit; text-decoration-color: #c9b0da; }
+.hero .about-button { margin-top: 1.6rem; }
+@media (max-width: 48rem) {
+  .hero {
+    min-height: clamp(32rem, 135vw, 43rem);
+    align-content: end;
+    padding: 2rem 5%;
+    background-image: linear-gradient(0deg, #080811 2%, #080811e8 30%, transparent 62%),
+      url("Imagens/fundo-matematica.jpg");
+    background-position: center 55%;
+  }
+  .hero .about-button { margin-top: 1rem; }
 }
-
+.post { padding: 1.6rem 0; border-top: 1px solid var(--line); }
+.post h2 { margin: .3rem 0; line-height: 1.25; }
+.post h2 a { text-decoration: none; }
+.post h2 a:hover { text-decoration: underline; }
+.post p { margin: .5rem 0; }
+.topic { color: var(--purple); font: 600 .85rem/1.4 var(--heading-font); letter-spacing: .06em; text-transform: uppercase; }
+.note h1 { margin-top: 1.25rem; }
+.note img { display: block; width: min(100%, 28rem); margin: 2rem auto; }
+.note .video { margin: 2rem auto; }
+.note li { margin-bottom: .6rem; }
+.note mjx-container { max-width: 100%; }
+.note mjx-container[display="true"] { overflow-y: hidden; padding: .4rem 0; }
 .about-button {
   display: inline-block;
   padding: .65rem 1.15rem;
@@ -100,7 +134,7 @@ mjx-container[display="true"] { overflow-x: auto; }
 .skip { position: fixed; z-index: 2; top: .5rem; left: .5rem; padding: .5rem; background: var(--paper); }
 .skip:not(:focus) { clip-path: inset(50%); }
 
-@media (max-width: 52rem) {
+@media (max-width: 58rem) {
   body { padding-right: 0; }
   main, footer { width: min(100% - 2rem, 47rem); }
   .site-navigation {
@@ -131,3 +165,4 @@ mjx-container[display="true"] { overflow-x: auto; }
     border-radius: .4rem;
   }
 }
+.bio-icon { height: .95em; width: auto; vertical-align: -.12em; }

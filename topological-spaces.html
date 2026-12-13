@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Topological spaces | Wendell Cunha</title>
+  <link rel="icon" href="Icones/favicon.ico">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="mathjax/tex-svg.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="site-navigation">
+    <a class="site-name" href="index.html">Wendell Cunha</a>
+    <details class="mobile-menu">
+      <summary>Menu</summary>
+      <nav aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="estudos.html">Research</a>
+          <a href="projetos.html" lang="pt-BR">Youtube: O quadro negro</a>
+          <a href="mundos.html" aria-current="page">Lecture notes</a>
+      </nav>
+    </details>
+    <nav class="desktop-menu" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+          <a href="estudos.html">Research</a>
+          <a href="projetos.html" lang="pt-BR">Youtube: O quadro negro</a>
+          <a href="mundos.html" aria-current="page">Lecture notes</a>
+    </nav>
+  </aside>
+  <main id="main" tabindex="-1">
+    <article class="note">
+      <a href="mundos.html">← Lecture notes</a>
+      <h1>Topological spaces</h1>
+      <a href="#original" lang="pt-BR">Ler em português</a>
+      <p>Topological spaces are sets equipped with a structure called a topology. This structure defines continuity and gives us a setting in which to evaluate expressions such as
+      \[\lim_{x \to \infty} e^{\cos(x^2)+1}\].
+      Formalizing this idea takes a little work, so let us start with some quick definitions.</p>
+    <p>A topology on a set \(X\) is a collection \(\tau\) of subsets of \(X\), called open sets, such that:</p>
+    <ol>
+      <li>\(\emptyset\) and \(X\) belong to \(\tau\).</li>
+      <li>For any collection \(\{U_{\lambda}\}_{\lambda \in L}\) with \(U_{\lambda} \in \tau\) for every \(\lambda \in L\), we have \(\bigcup_{\lambda \in L} U_{\lambda} \in \tau\).</li>
+      <li>For any finite collection \(\{U_n\}_{n \in M}\) with \(U_n \in \tau\) for every \(n \in M\), we have \(\bigcap_{n \in M} U_n \in \tau\).</li>
+    </ol>
+    <p>The sets in \(\tau\) are called open sets. A topological space is a set equipped with a topology.</p>
+    <h3>Examples of topological spaces</h3>
+    <h4>The real line</h4>
+    <p>The topology in this case is the collection of all unions of open intervals. An open interval is a set of the form
+      \((a,b)=\{x \in \mathbb{R}| a \lt x \lt b\}\).
+      For example, the interval \((0,1)\), arguably the most important interval in mathematics, is the set of all real numbers greater than zero and less than one.</p>
+      <section id="original" class="original" lang="pt-BR">
+        <h2>Espaços topológicos</h2>
+        <p class="texto-grupos">Espaços topológicos são conjuntos munidos de uma estrutura que chamamos de Topologia.
+            Basicamente é a estrutura que define o conceito de continuidade e aonde você pode calcular, por exemplo, calcular expressões do tipo
+            \[\lim_{x \to \infty} e^{\cos(x^2)+1}\].
+
+            Para formalizar essa ideia é preciso um pouco de trabalho. Por isso daremos algumas definições relâmpago
+        </p>
+        <p>
+            Uma topologia para um conjunto \(X\) é uma coleção \(\tau\) de subconjuntos de \(X\), chamados de abertos, tais que:
+        </p>
+            <ol>
+                <li>\(\emptyset\) e \(X\) \(\in \tau\)</li>
+                <li>Se uma coleção qualquer de conjuntos \(\{U_{\lambda}\}_{\lambda \in L} \in \tau\) para todo \(\lambda \in L\) então \(\bigcup_{\lambda \in L} U_{\lambda} \in \tau\)</li>
+                <li>Se uma coleção finita de conjuntos \(U_n \in \tau\) para todo \(n \in M\) então \(\bigcap_{n \in M} U_{n} \in \tau\)</li>
+
+            </ol>
+
+
+    Os conjuntos de \(\tau\) são chamados de Abertos. Um espaço topológico é um conjunto munido de uma topologia
+    <h3>Exemplos legais de Espaços topológicos</h3>
+    <h4>A reta</h4>
+    A topologia neste caso é a coleção de todas as uniões de intervalos abertos. Um intervalo aberto é um conjunto da forma \((a,b)= \{x \in \mathbb{R}| a \lt x \lt b\}\). Por exemplo, o intervalo \((0,1)\) (o intervalo mais importante de matemática, diga-se de passagem) é o conjunto de todos os números reais maiores que zero e menores que 1.
+        <p><a href="mundos.html#original">← Mundo dos Números</a></p>
+      </section>
+    </article>
+</main>
+  <footer>
+    <span>© Wendell Cunha</span>
+    <a href="https://busca-cv-lattes.cnpq.br/curriculo/4145728009638511" lang="pt-BR">Currículo Lattes</a>
+  </footer>
+</body>
+</html>
