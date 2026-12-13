@@ -134,7 +134,7 @@ mjx-container[display="true"] { overflow-x: auto; }
 .skip { position: fixed; z-index: 2; top: .5rem; left: .5rem; padding: .5rem; background: var(--paper); }
 .skip:not(:focus) { clip-path: inset(50%); }
 
-@media (max-width: 58rem) {
+@media (max-width: 69rem) {
   body { padding-right: 0; }
   main, footer { width: min(100% - 2rem, 47rem); }
   .site-navigation {
@@ -166,3 +166,18 @@ mjx-container[display="true"] { overflow-x: auto; }
   }
 }
 .bio-icon { height: .95em; width: auto; vertical-align: -.12em; }
+
+footer .instagram { display: inline-flex; gap: .35rem; align-items: center; }
+footer address {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem 2rem;
+  padding-top: .65rem;
+  font-style: normal;
+}
+footer address span { display: flex; flex-wrap: wrap; gap: 0 .5rem; font-weight: 600; }
+footer address a { font-weight: 400; overflow-wrap: anywhere; }
+@media (max-width: 40rem) {
+  footer address span { flex-direction: column; }
+}

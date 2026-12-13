@@ -1,0 +1,46 @@
+.convite {
+  margin: 2rem 0;
+  padding: clamp(1.1rem, 4vw, 2rem);
+  border-radius: .6rem;
+  background: #e6ece3;
+}
+.convite h2 { margin: 0; color: var(--link); font-size: 1.45rem; }
+.convite p { margin: .65rem 0; }
+.convite a { font-weight: 700; color: var(--purple); overflow-wrap: anywhere; }
+.niveis { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,18rem),1fr)); gap: 1.5rem; }
+.niveis h3 { margin: 0; color: var(--link); }
+.niveis p { margin: .45rem 0 0; }
+#dicas details { border-top: 1px solid var(--line); }
+#dicas details:last-of-type { border-bottom: 1px solid var(--line); }
+#dicas summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  color: var(--link);
+  cursor: pointer;
+  font: 700 1.15rem/1.4 var(--heading-font);
+}
+#dicas summary::-webkit-details-marker { display: none; }
+#dicas summary::after { content: "+"; color: var(--purple); font-size: 1.5rem; }
+#dicas details[open] summary::after { content: "−"; }
+#dicas details p { margin-top: 0; }
+#precos fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+#precos legend { padding: 0 0 .5rem; font-weight: 600; }
+#precos input { position: absolute; clip-path: inset(50%); }
+#precos label { display: inline-block; border: 1px solid var(--link); border-radius: 2rem; padding: .45rem .95rem; margin-bottom: .35rem; cursor: pointer; font-size: 1rem; }
+#precos input:focus-visible + label { outline: 3px solid var(--purple); outline-offset: 2px; }
+#precos input:checked + label { background: var(--link); color: white; }
+#calculo:checked ~ .demais, #demais:checked ~ .calculo { display: none; }
+.planos { display: grid; grid-template-columns: repeat(3,1fr); gap: .7rem; }
+.planos article { display: flex; flex-direction: column; background: white; border: 1px solid var(--line); border-radius: .7rem; padding: 1rem; font-size: .98rem; line-height: 1.5; }
+.planos article:nth-child(2) { background: #f5effa; border-color: var(--purple); }
+.planos small { font-weight: 700; color: var(--purple); font-size: .86rem; }
+.planos h3 { margin: .65rem 0 0; font-size: 1.23rem; }
+.planos p { margin: .4rem 0 1rem; }
+.planos strong { font: 700 1.65rem/1.2 var(--heading-font); color: var(--link); }
+.planos a { margin-top: auto; background: var(--link); color: white; text-align: center; padding: .7rem .2rem; border-radius: .4rem; text-decoration: none; font-weight: 600; }
+.planos article:nth-child(2) a { background: var(--purple); }
+.planos a:hover { text-decoration: underline; }
+@media(max-width: 48rem) { .planos { grid-template-columns: 1fr; } }
