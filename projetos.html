@@ -3,9 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Youtube: O quadro negro | Wendell Cunha</title>
+  <title>YouTube: O quadro negro | Wendell Cunha</title>
   <link rel="icon" href="Icones/favicon.ico">
   <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="canal.css">
+  <script defer src="canal.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Pular para o conteúdo</a>
@@ -16,20 +18,691 @@
       <nav aria-label="Navegação principal">
           <a href="index.html">Início</a>
           <a href="estudos.html">Pesquisa</a>
-          <a href="projetos.html" aria-current="page">Youtube: O quadro negro</a>
+          <a href="projetos.html" aria-current="page">YouTube: O quadro negro</a>
           <a href="mundos.html">Notas de aula</a>
       </nav>
     </details>
     <nav class="desktop-menu" aria-label="Navegação principal">
         <a href="index.html">Início</a>
           <a href="estudos.html">Pesquisa</a>
-          <a href="projetos.html" aria-current="page">Youtube: O quadro negro</a>
+          <a href="projetos.html" aria-current="page">YouTube: O quadro negro</a>
           <a href="mundos.html">Notas de aula</a>
     </nav>
   </aside>
   <main id="main" tabindex="-1">
-    <h1>Youtube: O quadro negro</h1>
-    <p><a href="https://www.youtube.com/channel/UCWtN7qHsJDwBp6U0aLmnNwg">Acessar o canal no YouTube</a></p>
+    <header class="canal">
+      <h1>O quadro negro</h1>
+      <a href="https://www.youtube.com/@oquadro_negro" target="_blank" rel="noopener">Visitar canal no YouTube ↗</a>
+    </header>
+    <form id="busca" hidden role="search">
+      <input type="search" placeholder="Buscar nos vídeos" aria-label="Buscar nos vídeos">
+      <select aria-label="Ordenar vídeos"><option value="tema">Por tema</option><option value="novo">Mais recentes</option><option value="antigo">Mais antigos</option><option value="curto">Mais curtos</option></select>
+      <div class="temas" role="group" aria-label="Filtrar por tema">
+        <button type="button" value="" aria-pressed="true">Todos</button>
+        <button type="button" value="m" aria-pressed="false">Matemática</button>
+        <button type="button" value="n" aria-pressed="false">Negritude</button>
+        <button type="button" value="a" aria-pressed="false">Autismo e neurodivergências</button>
+        <button type="button" value="v" aria-pressed="false">Vida acadêmica e conselhos</button>
+        <button type="button" value="o" aria-pressed="false">Outros tópicos</button>
+      </div>
+      <output aria-live="polite"></output>
+      <button type="reset">Limpar filtros</button>
+    </form>
+    <div class="lista">
+      <h2 data-tema="m">Matemática</h2>
+      <article data-temas="m" data-index="0" data-seconds="1678">
+        <a class="episodio" href="https://www.youtube.com/watch?v=-BUKzUOWyJo" target="_blank" rel="noopener" aria-labelledby="nome--BUKzUOWyJo ver--BUKzUOWyJo">
+          <img loading="lazy" src="Imagens/videos/-BUKzUOWyJo.jpg" width="480" height="270" alt="">
+          <small><time datetime="2026-11-02">02/11/2026</time> · 27:58</small>
+          <h3 id="nome--BUKzUOWyJo">Bora estudar Geometria Algébrica?</h3>
+          <p>Como passar de uma equação a uma figura? Apresento as primeiras ideias da geometria algébrica e o que motiva o estudo dessa relação.</p>
+          <span id="ver--BUKzUOWyJo">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="3" data-seconds="987">
+        <a class="episodio" href="https://www.youtube.com/watch?v=Mkexl3h4QGI" target="_blank" rel="noopener" aria-labelledby="nome-Mkexl3h4QGI ver-Mkexl3h4QGI">
+          <img loading="lazy" src="Imagens/videos/Mkexl3h4QGI.jpg" width="480" height="270" alt="">
+          <small><time datetime="2026-01-31">31/01/2026</time> · 16:27</small>
+          <h3 id="nome-Mkexl3h4QGI">Como um livro me ajudou a descobrir como Poincare descobriu um teorema numa viagem de trem 🚂</h3>
+          <p>Uma leitura sobre a descoberta de Poincaré ao embarcar numa viagem me levou a pensar no papel do descanso e do pensamento inconsciente na criação matemática.</p>
+          <span id="ver-Mkexl3h4QGI">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="11" data-seconds="1703">
+        <a class="episodio" href="https://www.youtube.com/watch?v=YCDSsOPgOeY" target="_blank" rel="noopener" aria-labelledby="nome-YCDSsOPgOeY ver-YCDSsOPgOeY">
+          <img loading="lazy" src="Imagens/videos/YCDSsOPgOeY.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-11-17">17/11/2025</time> · 28:23</small>
+          <h3 id="nome-YCDSsOPgOeY">Grupos = simetrias. Mas oq são simetrias?</h3>
+          <p>O que uma figura conserva depois de uma transformação? Uso a ideia de simetria para dar sentido ao conceito de grupo.</p>
+          <span id="ver-YCDSsOPgOeY">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="13" data-seconds="1569">
+        <a class="episodio" href="https://www.youtube.com/watch?v=E0dOg1DWGYc" target="_blank" rel="noopener" aria-labelledby="nome-E0dOg1DWGYc ver-E0dOg1DWGYc">
+          <img loading="lazy" src="Imagens/videos/E0dOg1DWGYc.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-11-10">10/11/2025</time> · 26:09</small>
+          <h3 id="nome-E0dOg1DWGYc">Porque o conceito de &quot;vetor&quot; é algo revolucionário na matemática</h3>
+          <p>O que muda quando deixamos de pensar no vetor apenas como uma seta? Uma conversa sobre o alcance dessa ideia na matemática.</p>
+          <span id="ver-E0dOg1DWGYc">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="14" data-seconds="929">
+        <a class="episodio" href="https://www.youtube.com/watch?v=C5vykEBErvw" target="_blank" rel="noopener" aria-labelledby="nome-C5vykEBErvw ver-C5vykEBErvw">
+          <img loading="lazy" src="Imagens/videos/C5vykEBErvw.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-11-05">05/11/2025</time> · 15:29</small>
+          <h3 id="nome-C5vykEBErvw">Continuando de onde parei ✨</h3>
+          <p>Retomo uma conta no papel e mostro a continuação do raciocínio, acompanhando cada passo à mão.</p>
+          <span id="ver-C5vykEBErvw">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="16" data-seconds="913">
+        <a class="episodio" href="https://www.youtube.com/watch?v=wQsNRDsbJfY" target="_blank" rel="noopener" aria-labelledby="nome-wQsNRDsbJfY ver-wQsNRDsbJfY">
+          <img loading="lazy" src="Imagens/videos/wQsNRDsbJfY.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-10-25">25/10/2025</time> · 15:13</small>
+          <h3 id="nome-wQsNRDsbJfY">Teorema do dia: resolvi o exercício sobre fibrados</h3>
+          <p>Apresento a resolução de um exercício sobre fibrados e acompanho os cálculos no papel.</p>
+          <span id="ver-wQsNRDsbJfY">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="19" data-seconds="1986">
+        <a class="episodio" href="https://www.youtube.com/watch?v=CbRmo3xb2vM" target="_blank" rel="noopener" aria-labelledby="nome-CbRmo3xb2vM ver-CbRmo3xb2vM">
+          <img loading="lazy" src="Imagens/videos/CbRmo3xb2vM.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-10-20">20/10/2025</time> · 33:06</small>
+          <h3 id="nome-CbRmo3xb2vM">APRENDA A COLAR (objetos geométricos, não em provas)!</h3>
+          <p>Como construir um objeto geométrico a partir de pedaços? Apresento a ideia de colagem e o papel das regiões em que as partes se encontram.</p>
+          <span id="ver-CbRmo3xb2vM">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="21" data-seconds="1449">
+        <a class="episodio" href="https://www.youtube.com/watch?v=70y7iXLZvDA" target="_blank" rel="noopener" aria-labelledby="nome-70y7iXLZvDA ver-70y7iXLZvDA">
+          <img loading="lazy" src="Imagens/videos/70y7iXLZvDA.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-10-08">08/10/2025</time> · 24:09</small>
+          <h3 id="nome-70y7iXLZvDA">O começo da Geometria algébrica: a topologia de Zariski</h3>
+          <p>Os conjuntos de zeros de polinômios dão origem aos fechados de Zariski. Mostro como essa construção aproxima a álgebra da topologia.</p>
+          <span id="ver-70y7iXLZvDA">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="22" data-seconds="438">
+        <a class="episodio" href="https://www.youtube.com/watch?v=_nhrkQ2PoL0" target="_blank" rel="noopener" aria-labelledby="nome-_nhrkQ2PoL0 ver-_nhrkQ2PoL0">
+          <img loading="lazy" src="Imagens/videos/_nhrkQ2PoL0.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-09-29">29/09/2025</time> · 7:18</small>
+          <h3 id="nome-_nhrkQ2PoL0">Os números explicam tudo!</h3>
+          <p>Até onde os números nos ajudam a explicar o universo? Uma reflexão sobre o poder das descrições matemáticas.</p>
+          <span id="ver-_nhrkQ2PoL0">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="25" data-seconds="563">
+        <a class="episodio" href="https://www.youtube.com/watch?v=lYfqq6AslSQ" target="_blank" rel="noopener" aria-labelledby="nome-lYfqq6AslSQ ver-lYfqq6AslSQ">
+          <img loading="lazy" src="Imagens/videos/lYfqq6AslSQ.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-09-24">24/09/2025</time> · 9:23</small>
+          <h3 id="nome-lYfqq6AslSQ">Exercício resolvido sobre grupos de Lie</h3>
+          <p>Acompanho no papel a resolução de um exercício sobre grupos de Lie, objetos que combinam estrutura de grupo e geometria diferencial.</p>
+          <span id="ver-lYfqq6AslSQ">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="26" data-seconds="817">
+        <a class="episodio" href="https://www.youtube.com/watch?v=UsXHAMrQObk" target="_blank" rel="noopener" aria-labelledby="nome-UsXHAMrQObk ver-UsXHAMrQObk">
+          <img loading="lazy" src="Imagens/videos/UsXHAMrQObk.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-09-20">20/09/2025</time> · 13:37</small>
+          <h3 id="nome-UsXHAMrQObk">O que são homomorfismo de grupos? Exercício resolvido!</h3>
+          <p>O que uma aplicação precisa preservar para ser um homomorfismo de grupos? Parto da definição e resolvo um exercício.</p>
+          <span id="ver-UsXHAMrQObk">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="27" data-seconds="282">
+        <a class="episodio" href="https://www.youtube.com/watch?v=xicWX2ORM_g" target="_blank" rel="noopener" aria-labelledby="nome-xicWX2ORM_g ver-xicWX2ORM_g">
+          <img loading="lazy" src="Imagens/videos/xicWX2ORM_g.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-09-19">19/09/2025</time> · 4:42</small>
+          <h3 id="nome-xicWX2ORM_g">Exercício resolvido: todo grupo de ordem par tem elemento de ordem 2</h3>
+          <p>Como garantir que, em um grupo finito de ordem par, algum elemento diferente da identidade seja o próprio inverso?</p>
+          <span id="ver-xicWX2ORM_g">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="28" data-seconds="1802">
+        <a class="episodio" href="https://www.youtube.com/watch?v=EyFZMYLimOE" target="_blank" rel="noopener" aria-labelledby="nome-EyFZMYLimOE ver-EyFZMYLimOE">
+          <img loading="lazy" src="Imagens/videos/EyFZMYLimOE.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-09-19">19/09/2025</time> · 30:02</small>
+          <h3 id="nome-EyFZMYLimOE">Como as geometrias nascem? Os segredos por trás de toda a geometria</h3>
+          <p>Parto de um conjunto e mostro como a escolha de uma estrutura muda as perguntas que podemos fazer sobre sua geometria.</p>
+          <span id="ver-EyFZMYLimOE">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="29" data-seconds="306">
+        <a class="episodio" href="https://www.youtube.com/watch?v=DWTfWs_WZAY" target="_blank" rel="noopener" aria-labelledby="nome-DWTfWs_WZAY ver-DWTfWs_WZAY">
+          <img loading="lazy" src="Imagens/videos/DWTfWs_WZAY.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-09-17">17/09/2025</time> · 5:06</small>
+          <h3 id="nome-DWTfWs_WZAY">Tá rolando um esquema: definição de esquema em geometria algébrica</h3>
+          <p>Uma introdução à definição de esquema e ao vocabulário usado para descrever esses objetos em geometria algébrica.</p>
+          <span id="ver-DWTfWs_WZAY">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="30" data-seconds="181">
+        <a class="episodio" href="https://www.youtube.com/watch?v=FOZ9mWoRN9o" target="_blank" rel="noopener" aria-labelledby="nome-FOZ9mWoRN9o ver-FOZ9mWoRN9o">
+          <img loading="lazy" src="Imagens/videos/FOZ9mWoRN9o.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-09-15">15/09/2025</time> · 3:01</small>
+          <h3 id="nome-FOZ9mWoRN9o">Exemplo de porque o funtor produto tensorial não é exato! #mathematics</h3>
+          <p>Um contraexemplo mostra como aplicar o produto tensorial a uma sequência exata pode destruir a injetividade de uma das aplicações.</p>
+          <span id="ver-FOZ9mWoRN9o">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="31" data-seconds="181">
+        <a class="episodio" href="https://www.youtube.com/watch?v=-2Ad7LInBP0" target="_blank" rel="noopener" aria-labelledby="nome--2Ad7LInBP0 ver--2Ad7LInBP0">
+          <img loading="lazy" src="Imagens/videos/-2Ad7LInBP0.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-09-15">15/09/2025</time> · 3:01</small>
+          <h3 id="nome--2Ad7LInBP0">Um exemplo interessante de álgebra homologica</h3>
+          <p>Uma conta no quadro para explorar um exemplo de álgebra homológica e acompanhar as relações entre as aplicações.</p>
+          <span id="ver--2Ad7LInBP0">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="38" data-seconds="1613">
+        <a class="episodio" href="https://www.youtube.com/watch?v=jaF8hAzNoiE" target="_blank" rel="noopener" aria-labelledby="nome-jaF8hAzNoiE ver-jaF8hAzNoiE">
+          <img loading="lazy" src="Imagens/videos/jaF8hAzNoiE.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-08-12">12/08/2025</time> · 26:53</small>
+          <h3 id="nome-jaF8hAzNoiE">Abstração na matemática: criando um espaço vetorial com ⬛ e ❤️</h3>
+          <p>O que precisamos definir para transformar símbolos como um quadrado e um coração em elementos de um espaço vetorial?</p>
+          <span id="ver-jaF8hAzNoiE">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="39" data-seconds="1627">
+        <a class="episodio" href="https://www.youtube.com/watch?v=PWWgclK1O2k" target="_blank" rel="noopener" aria-labelledby="nome-PWWgclK1O2k ver-PWWgclK1O2k">
+          <img loading="lazy" src="Imagens/videos/PWWgclK1O2k.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-08-10">10/08/2025</time> · 27:07</small>
+          <h3 id="nome-PWWgclK1O2k">Definição de subgrupos (com exercício resolvido)</h3>
+          <p>Quando um subconjunto de um grupo é também um grupo com a mesma operação? Aplico a definição a um exercício.</p>
+          <span id="ver-PWWgclK1O2k">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="44" data-seconds="1321">
+        <a class="episodio" href="https://www.youtube.com/watch?v=MZQeuAndVsM" target="_blank" rel="noopener" aria-labelledby="nome-MZQeuAndVsM ver-MZQeuAndVsM">
+          <img loading="lazy" src="Imagens/videos/MZQeuAndVsM.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-07-21">21/07/2025</time> · 22:01</small>
+          <h3 id="nome-MZQeuAndVsM">A ordem de um grupo EXERCÍCIO RESOLVIDO 😯</h3>
+          <p>Um exercício resolvido sobre a ordem de um grupo, isto é, a quantidade de elementos que ele possui.</p>
+          <span id="ver-MZQeuAndVsM">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="47" data-seconds="788">
+        <a class="episodio" href="https://www.youtube.com/watch?v=FW0_hALPosU" target="_blank" rel="noopener" aria-labelledby="nome-FW0_hALPosU ver-FW0_hALPosU">
+          <img loading="lazy" src="Imagens/videos/FW0_hALPosU.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-22">22/06/2025</time> · 13:08</small>
+          <h3 id="nome-FW0_hALPosU">Introdução à geometria algébrica (part. especial Iury)</h3>
+          <p>Com a participação de Iury, apresento algumas perguntas que aproximam a linguagem das equações do estudo de objetos geométricos.</p>
+          <span id="ver-FW0_hALPosU">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="55" data-seconds="150">
+        <a class="episodio" href="https://www.youtube.com/watch?v=aT4VgMyoRic" target="_blank" rel="noopener" aria-labelledby="nome-aT4VgMyoRic ver-aT4VgMyoRic">
+          <img loading="lazy" src="Imagens/videos/aT4VgMyoRic.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-05">05/06/2025</time> · 2:30</small>
+          <h3 id="nome-aT4VgMyoRic">Rotações no plano formam um grupo!</h3>
+          <p>Uma apresentação curta da ideia de compor rotações do plano em torno de um mesmo ponto.</p>
+          <span id="ver-aT4VgMyoRic">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="56" data-seconds="409">
+        <a class="episodio" href="https://www.youtube.com/watch?v=OL-YThgT0c4" target="_blank" rel="noopener" aria-labelledby="nome-OL-YThgT0c4 ver-OL-YThgT0c4">
+          <img loading="lazy" src="Imagens/videos/OL-YThgT0c4.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-05">05/06/2025</time> · 6:49</small>
+          <h3 id="nome-OL-YThgT0c4">As rotações no plano formam um grupo!</h3>
+          <p>Por que duas rotações sucessivas em torno da origem equivalem a outra rotação? Essa é a porta de entrada para estudar o grupo das rotações do plano.</p>
+          <span id="ver-OL-YThgT0c4">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="60" data-seconds="139">
+        <a class="episodio" href="https://www.youtube.com/watch?v=F7LqJKhJug0" target="_blank" rel="noopener" aria-labelledby="nome-F7LqJKhJug0 ver-F7LqJKhJug0">
+          <img loading="lazy" src="Imagens/videos/F7LqJKhJug0.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-02">02/06/2025</time> · 2:19</small>
+          <h3 id="nome-F7LqJKhJug0">Surgimento da teoria de grupos #mathematics #grouptheory</h3>
+          <p>Uma breve introdução histórica às perguntas matemáticas que motivaram o surgimento da teoria de grupos.</p>
+          <span id="ver-F7LqJKhJug0">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="61" data-seconds="1429">
+        <a class="episodio" href="https://www.youtube.com/watch?v=VhTqVkGPnnQ" target="_blank" rel="noopener" aria-labelledby="nome-VhTqVkGPnnQ ver-VhTqVkGPnnQ">
+          <img loading="lazy" src="Imagens/videos/VhTqVkGPnnQ.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-02">02/06/2025</time> · 23:49</small>
+          <h3 id="nome-VhTqVkGPnnQ">O que são grupos?</h3>
+          <p>Um primeiro contato com a ideia de grupo e as condições que uma operação deve satisfazer.</p>
+          <span id="ver-VhTqVkGPnnQ">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="64" data-seconds="1172">
+        <a class="episodio" href="https://www.youtube.com/watch?v=wfzaaKf0-tw" target="_blank" rel="noopener" aria-labelledby="nome-wfzaaKf0-tw ver-wfzaaKf0-tw">
+          <img loading="lazy" src="Imagens/videos/wfzaaKf0-tw.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-05-31">31/05/2025</time> · 19:32</small>
+          <h3 id="nome-wfzaaKf0-tw">Passos iniciais para estudar Álgebra Abstrata comigo</h3>
+          <p>Por onde começar a estudar álgebra abstrata? Apresento uma proposta de primeiros passos para acompanhar o tema no canal.</p>
+          <span id="ver-wfzaaKf0-tw">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="67" data-seconds="1637">
+        <a class="episodio" href="https://www.youtube.com/watch?v=WJCyE1KOMYw" target="_blank" rel="noopener" aria-labelledby="nome-WJCyE1KOMYw ver-WJCyE1KOMYw">
+          <img loading="lazy" src="Imagens/videos/WJCyE1KOMYw.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-05-01">01/05/2025</time> · 27:17</small>
+          <h3 id="nome-WJCyE1KOMYw">Como &quot;descobrir&quot; novos teoremas?</h3>
+          <p>Como sair da resolução de exercícios e começar a formular perguntas que podem levar a novos teoremas?</p>
+          <span id="ver-WJCyE1KOMYw">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="69" data-seconds="1292">
+        <a class="episodio" href="https://www.youtube.com/watch?v=_r4dfXXqosE" target="_blank" rel="noopener" aria-labelledby="nome-_r4dfXXqosE ver-_r4dfXXqosE">
+          <img loading="lazy" src="Imagens/videos/_r4dfXXqosE.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-01-03">03/01/2025</time> · 21:32</small>
+          <h3 id="nome-_r4dfXXqosE">Espaços TOPologicos</h3>
+          <p>Como decidir quais subconjuntos de um espaço são abertos? Apresento a ideia de espaço topológico.</p>
+          <span id="ver-_r4dfXXqosE">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="m" data-index="70" data-seconds="817">
+        <a class="episodio" href="https://www.youtube.com/watch?v=nYISWCigoqA" target="_blank" rel="noopener" aria-labelledby="nome-nYISWCigoqA ver-nYISWCigoqA">
+          <img loading="lazy" src="Imagens/videos/nYISWCigoqA.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-01-03">03/01/2025</time> · 13:37</small>
+          <h3 id="nome-nYISWCigoqA">Espaços TOPologicos: motivação</h3>
+          <p>Que perguntas nos levam a estudar topologia? Uma introdução às motivações que antecedem a definição de espaço topológico.</p>
+          <span id="ver-nYISWCigoqA">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <h2 data-tema="n">Negritude</h2>
+      <article data-temas="n" data-index="15" data-seconds="148">
+        <a class="episodio" href="https://www.youtube.com/watch?v=4tPsJk-u2X0" target="_blank" rel="noopener" aria-labelledby="nome-4tPsJk-u2X0 ver-4tPsJk-u2X0">
+          <img loading="lazy" src="Imagens/videos/4tPsJk-u2X0.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-10-27">27/10/2025</time> · 2:28</small>
+          <h3 id="nome-4tPsJk-u2X0">Uma avalanche de racismo nas redes sociais está acabando com a nossa saúde mental</h3>
+          <p>Falo sobre o desgaste de encontrar ataques racistas repetidamente nas redes sociais e o impacto disso na saúde mental.</p>
+          <span id="ver-4tPsJk-u2X0">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="n" data-index="17" data-seconds="1567">
+        <a class="episodio" href="https://www.youtube.com/watch?v=XOrtrrJ2x1o" target="_blank" rel="noopener" aria-labelledby="nome-XOrtrrJ2x1o ver-XOrtrrJ2x1o">
+          <img loading="lazy" src="Imagens/videos/XOrtrrJ2x1o.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-10-25">25/10/2025</time> · 26:07</small>
+          <h3 id="nome-XOrtrrJ2x1o">Eles participaram de um experimento sobre racismo e este foi o resultado</h3>
+          <p>O que um experimento sobre racismo revelou sobre seus participantes? Comento os resultados e o que podemos aprender com eles.</p>
+          <span id="ver-XOrtrrJ2x1o">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="n" data-index="20" data-seconds="1633">
+        <a class="episodio" href="https://www.youtube.com/watch?v=etcFrxfmxoY" target="_blank" rel="noopener" aria-labelledby="nome-etcFrxfmxoY ver-etcFrxfmxoY">
+          <img loading="lazy" src="Imagens/videos/etcFrxfmxoY.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-10-11">11/10/2025</time> · 27:13</small>
+          <h3 id="nome-etcFrxfmxoY">Negros na ficção: dor ou objetificação?</h3>
+          <p>Que papéis a ficção reserva às pessoas negras? Discuto a repetição de narrativas de sofrimento e de representações que objetificam personagens negros.</p>
+          <span id="ver-etcFrxfmxoY">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="n" data-index="32" data-seconds="168">
+        <a class="episodio" href="https://www.youtube.com/watch?v=9ZjxgmzwZyo" target="_blank" rel="noopener" aria-labelledby="nome-9ZjxgmzwZyo ver-9ZjxgmzwZyo">
+          <img loading="lazy" src="Imagens/videos/9ZjxgmzwZyo.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-09-01">01/09/2025</time> · 2:48</small>
+          <h3 id="nome-9ZjxgmzwZyo">Dizendo o ÓBVIO sobre cotas raciais</h3>
+          <p>Uma conversa direta sobre as desigualdades raciais que motivam a política de cotas.</p>
+          <span id="ver-9ZjxgmzwZyo">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="n" data-index="42" data-seconds="180">
+        <a class="episodio" href="https://www.youtube.com/watch?v=TGMExoKlIkc" target="_blank" rel="noopener" aria-labelledby="nome-TGMExoKlIkc ver-TGMExoKlIkc">
+          <img loading="lazy" src="Imagens/videos/TGMExoKlIkc.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-07-24">24/07/2025</time> · 3:00</small>
+          <h3 id="nome-TGMExoKlIkc">Brancos se colocam em lugares medíocres?</h3>
+          <p>Uma provocação sobre branquitude, expectativas e quem pode se permitir ocupar certos espaços sem precisar provar excelência.</p>
+          <span id="ver-TGMExoKlIkc">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="n" data-index="52" data-seconds="1057">
+        <a class="episodio" href="https://www.youtube.com/watch?v=oFrr-Ke9YTI" target="_blank" rel="noopener" aria-labelledby="nome-oFrr-Ke9YTI ver-oFrr-Ke9YTI">
+          <img loading="lazy" src="Imagens/videos/oFrr-Ke9YTI.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-11">11/06/2025</time> · 17:37</small>
+          <h3 id="nome-oFrr-Ke9YTI">Perfil racial dos ingressantes na Unicamp preocupa!</h3>
+          <p>Comento o perfil racial dos estudantes que ingressam na Unicamp e as questões que esses dados levantam sobre acesso à universidade.</p>
+          <span id="ver-oFrr-Ke9YTI">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="n" data-index="53" data-seconds="115">
+        <a class="episodio" href="https://www.youtube.com/watch?v=ksarPsSGB3M" target="_blank" rel="noopener" aria-labelledby="nome-ksarPsSGB3M ver-ksarPsSGB3M">
+          <img loading="lazy" src="Imagens/videos/ksarPsSGB3M.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-06">06/06/2025</time> · 1:55</small>
+          <h3 id="nome-ksarPsSGB3M">Será que foi racismo?</h3>
+          <p>Uma pergunta em formato curto sobre como identificar o racismo em uma situação cotidiana.</p>
+          <span id="ver-ksarPsSGB3M">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="n" data-index="54" data-seconds="812">
+        <a class="episodio" href="https://www.youtube.com/watch?v=YgtydhbKDeY" target="_blank" rel="noopener" aria-labelledby="nome-YgtydhbKDeY ver-YgtydhbKDeY">
+          <img loading="lazy" src="Imagens/videos/YgtydhbKDeY.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-06">06/06/2025</time> · 13:32</small>
+          <h3 id="nome-YgtydhbKDeY">Será que foi racismo?</h3>
+          <p>Uma conversa mais longa sobre a dúvida que dá título ao vídeo e a dificuldade de reconhecer uma situação de racismo.</p>
+          <span id="ver-YgtydhbKDeY">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="n" data-index="57" data-seconds="166">
+        <a class="episodio" href="https://www.youtube.com/watch?v=nSycvO23i8E" target="_blank" rel="noopener" aria-labelledby="nome-nSycvO23i8E ver-nSycvO23i8E">
+          <img loading="lazy" src="Imagens/videos/nSycvO23i8E.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-04">04/06/2025</time> · 2:46</small>
+          <h3 id="nome-nSycvO23i8E">Existem limites para o humor. Racismo não é piada.</h3>
+          <p>Onde termina a piada e começa a agressão? Discuto por que o humor não justifica o racismo.</p>
+          <span id="ver-nSycvO23i8E">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="n" data-index="66" data-seconds="180">
+        <a class="episodio" href="https://www.youtube.com/watch?v=NZ31cNazo7E" target="_blank" rel="noopener" aria-labelledby="nome-NZ31cNazo7E ver-NZ31cNazo7E">
+          <img loading="lazy" src="Imagens/videos/NZ31cNazo7E.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-05-17">17/05/2025</time> · 3:00</small>
+          <h3 id="nome-NZ31cNazo7E">Algumas respostas da caixinha do insta. #mathematics #racial</h3>
+          <p>Respondo a perguntas enviadas pelo Instagram sobre matemática e questões raciais.</p>
+          <span id="ver-NZ31cNazo7E">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="n" data-index="71" data-seconds="866">
+        <a class="episodio" href="https://www.youtube.com/watch?v=6lBu7Tj5G2w" target="_blank" rel="noopener" aria-labelledby="nome-6lBu7Tj5G2w ver-6lBu7Tj5G2w">
+          <img loading="lazy" src="Imagens/videos/6lBu7Tj5G2w.jpg" width="480" height="270" alt="">
+          <small><time datetime="2024-06-15">15/06/2024</time> · 14:26</small>
+          <h3 id="nome-6lBu7Tj5G2w">Vamos falar de cotas</h3>
+          <p>Uma conversa sobre cotas e o papel das políticas de acesso no enfrentamento das desigualdades raciais.</p>
+          <span id="ver-6lBu7Tj5G2w">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <h2 data-tema="a">Autismo e neurodivergências</h2>
+      <article data-temas="a" data-index="6" data-seconds="952">
+        <a class="episodio" href="https://www.youtube.com/watch?v=m_GUkZrw7-E" target="_blank" rel="noopener" aria-labelledby="nome-m_GUkZrw7-E ver-m_GUkZrw7-E">
+          <img loading="lazy" src="Imagens/videos/m_GUkZrw7-E.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-12-29">29/12/2025</time> · 15:52</small>
+          <h3 id="nome-m_GUkZrw7-E">O que a Vanessa da Mata me ensinou sobre ser diferente?</h3>
+          <p>Uma música de Vanessa da Mata me fez pensar no que significa ser diferente. Compartilho essa reflexão sobre diversidade e neurodivergência.</p>
+          <span id="ver-m_GUkZrw7-E">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <h2 data-tema="v">Vida acadêmica e conselhos</h2>
+      <article data-temas="v" data-index="2" data-seconds="1274">
+        <a class="episodio" href="https://www.youtube.com/watch?v=0kFZGV-AJAs" target="_blank" rel="noopener" aria-labelledby="nome-0kFZGV-AJAs ver-0kFZGV-AJAs">
+          <img loading="lazy" src="Imagens/videos/0kFZGV-AJAs.jpg" width="480" height="270" alt="">
+          <small><time datetime="2026-02-03">03/02/2026</time> · 21:14</small>
+          <h3 id="nome-0kFZGV-AJAs">Não poder errar está acabando com você!</h3>
+          <p>Quando tudo precisa sair perfeito de primeira, até começar fica difícil. Falo sobre como o medo de errar afeta minha produtividade e meu bem-estar.</p>
+          <span id="ver-0kFZGV-AJAs">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="vna" data-index="4" data-seconds="2473">
+        <a class="episodio" href="https://www.youtube.com/watch?v=AOKLp3GIR4E" target="_blank" rel="noopener" aria-labelledby="nome-AOKLp3GIR4E ver-AOKLp3GIR4E">
+          <img loading="lazy" src="Imagens/videos/AOKLp3GIR4E.jpg" width="480" height="270" alt="">
+          <small><time datetime="2026-01-11">11/01/2026</time> · 41:13</small>
+          <h3 id="nome-AOKLp3GIR4E">Porque penso em desistir do doutorado?</h3>
+          <p>Compartilho as dificuldades que me fazem pensar em desistir do doutorado e o que significa viver essa etapa como homem negro, pobre e neurodivergente.</p>
+          <span id="ver-AOKLp3GIR4E">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="5" data-seconds="973">
+        <a class="episodio" href="https://www.youtube.com/watch?v=5ljklxTvRxo" target="_blank" rel="noopener" aria-labelledby="nome-5ljklxTvRxo ver-5ljklxTvRxo">
+          <img loading="lazy" src="Imagens/videos/5ljklxTvRxo.jpg" width="480" height="270" alt="">
+          <small><time datetime="2026-01-06">06/01/2026</time> · 16:13</small>
+          <h3 id="nome-5ljklxTvRxo">Vou fazer minha primeira qualificação de doutorado</h3>
+          <p>Como estou me preparando para a primeira qualificação do doutorado em Matemática na UFF e o que espero dessa etapa.</p>
+          <span id="ver-5ljklxTvRxo">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="7" data-seconds="987">
+        <a class="episodio" href="https://www.youtube.com/watch?v=KmYj8Y-MWbA" target="_blank" rel="noopener" aria-labelledby="nome-KmYj8Y-MWbA ver-KmYj8Y-MWbA">
+          <img loading="lazy" src="Imagens/videos/KmYj8Y-MWbA.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-12-27">27/12/2025</time> · 16:27</small>
+          <h3 id="nome-KmYj8Y-MWbA">Se você também se acha LENTO, veja isto</h3>
+          <p>A pressão por rapidez na universidade pode fazer a gente se sentir atrasado. Falo do tempo que uma ideia matemática leva para amadurecer.</p>
+          <span id="ver-KmYj8Y-MWbA">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="8" data-seconds="844">
+        <a class="episodio" href="https://www.youtube.com/watch?v=jBB_lUpVEL4" target="_blank" rel="noopener" aria-labelledby="nome-jBB_lUpVEL4 ver-jBB_lUpVEL4">
+          <img loading="lazy" src="Imagens/videos/jBB_lUpVEL4.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-12-08">08/12/2025</time> · 14:04</small>
+          <h3 id="nome-jBB_lUpVEL4">Ensinamentos direto da minha parede</h3>
+          <p>Mostro os recados que deixo na parede em frente à minha mesa e explico por que escolhi cada frase.</p>
+          <span id="ver-jBB_lUpVEL4">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="9" data-seconds="1343">
+        <a class="episodio" href="https://www.youtube.com/watch?v=m-Y80V_8TZg" target="_blank" rel="noopener" aria-labelledby="nome-m-Y80V_8TZg ver-m-Y80V_8TZg">
+          <img loading="lazy" src="Imagens/videos/m-Y80V_8TZg.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-11-26">26/11/2025</time> · 22:23</small>
+          <h3 id="nome-m-Y80V_8TZg">Pare de produzir para os outros: faça algo pra você!</h3>
+          <p>Entre prazos e cobranças da universidade, quanto tempo sobra para estudar algo que você escolheu por curiosidade?</p>
+          <span id="ver-m-Y80V_8TZg">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="10" data-seconds="942">
+        <a class="episodio" href="https://www.youtube.com/watch?v=epHHiHipoZo" target="_blank" rel="noopener" aria-labelledby="nome-epHHiHipoZo ver-epHHiHipoZo">
+          <img loading="lazy" src="Imagens/videos/epHHiHipoZo.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-11-24">24/11/2025</time> · 15:42</small>
+          <h3 id="nome-epHHiHipoZo">Nem tudo você vai entender de cara (e tá tudo bem)</h3>
+          <p>Por que uma ideia que parece impossível hoje pode fazer sentido depois de algumas tentativas? Uma conversa sobre respeitar o tempo de aprender.</p>
+          <span id="ver-epHHiHipoZo">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="12" data-seconds="1293">
+        <a class="episodio" href="https://www.youtube.com/watch?v=SSmLs-HkfvA" target="_blank" rel="noopener" aria-labelledby="nome-SSmLs-HkfvA ver-SSmLs-HkfvA">
+          <img loading="lazy" src="Imagens/videos/SSmLs-HkfvA.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-11-15">15/11/2025</time> · 21:33</small>
+          <h3 id="nome-SSmLs-HkfvA">Nem todo conteúdo é &quot;acessível&quot; e porque isso não é um problema</h3>
+          <p>Uma reflexão sobre o papel dos conhecimentos prévios e os limites de explicar um assunto para todos os públicos ao mesmo tempo.</p>
+          <span id="ver-SSmLs-HkfvA">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="18" data-seconds="1900">
+        <a class="episodio" href="https://www.youtube.com/watch?v=IjUARAJLh4Q" target="_blank" rel="noopener" aria-labelledby="nome-IjUARAJLh4Q ver-IjUARAJLh4Q">
+          <img loading="lazy" src="Imagens/videos/IjUARAJLh4Q.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-10-24">24/10/2025</time> · 31:40</small>
+          <h3 id="nome-IjUARAJLh4Q">Learning by teaching e porque você deveria ensinar algo que está aprendendo</h3>
+          <p>Explicar uma ideia a outra pessoa pode revelar exatamente onde ainda temos dúvidas. É o ponto de partida para aprender ensinando.</p>
+          <span id="ver-IjUARAJLh4Q">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="23" data-seconds="631">
+        <a class="episodio" href="https://www.youtube.com/watch?v=DJ5pWD2fSTk" target="_blank" rel="noopener" aria-labelledby="nome-DJ5pWD2fSTk ver-DJ5pWD2fSTk">
+          <img loading="lazy" src="Imagens/videos/DJ5pWD2fSTk.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-09-28">28/09/2025</time> · 10:31</small>
+          <h3 id="nome-DJ5pWD2fSTk">Tire um tempo pra &quot;não fazer nada&quot;</h3>
+          <p>Um convite a reservar um tempo sem metas de produtividade e observar como nos sentimos quando paramos.</p>
+          <span id="ver-DJ5pWD2fSTk">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="24" data-seconds="960">
+        <a class="episodio" href="https://www.youtube.com/watch?v=OIF5NP3DqfA" target="_blank" rel="noopener" aria-labelledby="nome-OIF5NP3DqfA ver-OIF5NP3DqfA">
+          <img loading="lazy" src="Imagens/videos/OIF5NP3DqfA.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-09-27">27/09/2025</time> · 16:00</small>
+          <h3 id="nome-OIF5NP3DqfA">Se fizer sentido pra você, NÃO DESISTA!</h3>
+          <p>O que ainda faz sentido para você quando surge a vontade de desistir? Uma conversa sobre os motivos para continuar.</p>
+          <span id="ver-OIF5NP3DqfA">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="33" data-seconds="1382">
+        <a class="episodio" href="https://www.youtube.com/watch?v=dKMtfm4Y8Ww" target="_blank" rel="noopener" aria-labelledby="nome-dKMtfm4Y8Ww ver-dKMtfm4Y8Ww">
+          <img loading="lazy" src="Imagens/videos/dKMtfm4Y8Ww.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-08-22">22/08/2025</time> · 23:02</small>
+          <h3 id="nome-dKMtfm4Y8Ww">O que ninguém tem coragem de te dizer sobre a pós graduação</h3>
+          <p>Falo sobre remuneração, desvalorização e desigualdade na pós-graduação, aspectos que nem sempre aparecem quando se escolhe seguir a carreira acadêmica.</p>
+          <span id="ver-dKMtfm4Y8Ww">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="35" data-seconds="738">
+        <a class="episodio" href="https://www.youtube.com/watch?v=3KIMmG6OF7U" target="_blank" rel="noopener" aria-labelledby="nome-3KIMmG6OF7U ver-3KIMmG6OF7U">
+          <img loading="lazy" src="Imagens/videos/3KIMmG6OF7U.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-08-20">20/08/2025</time> · 12:18</small>
+          <h3 id="nome-3KIMmG6OF7U">Como lidar com a FRUSTRAÇÃO na carreira acadêmica?</h3>
+          <p>Como seguir estudando quando o resultado fica aquém do esperado? Uma conversa sobre frustração na carreira acadêmica.</p>
+          <span id="ver-3KIMmG6OF7U">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="40" data-seconds="181">
+        <a class="episodio" href="https://www.youtube.com/watch?v=plc6Y6cD494" target="_blank" rel="noopener" aria-labelledby="nome-plc6Y6cD494 ver-plc6Y6cD494">
+          <img loading="lazy" src="Imagens/videos/plc6Y6cD494.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-08-02">02/08/2025</time> · 3:01</small>
+          <h3 id="nome-plc6Y6cD494">O perigo da matemática &quot;mastigada&quot; no YouTube</h3>
+          <p>Qual é o risco de acompanhar uma solução pronta e confundir familiaridade com compreensão? Uma reflexão sobre estudar matemática pelo YouTube.</p>
+          <span id="ver-plc6Y6cD494">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="41" data-seconds="933">
+        <a class="episodio" href="https://www.youtube.com/watch?v=T8QnU9v5AiE" target="_blank" rel="noopener" aria-labelledby="nome-T8QnU9v5AiE ver-T8QnU9v5AiE">
+          <img loading="lazy" src="Imagens/videos/T8QnU9v5AiE.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-08-01">01/08/2025</time> · 15:33</small>
+          <h3 id="nome-T8QnU9v5AiE">O jeito CERTO de usar o chat GPT pra estudar Matemática.</h3>
+          <p>Como usar o ChatGPT como ferramenta de estudo quando estamos aprendendo a resolver problemas de matemática?</p>
+          <span id="ver-T8QnU9v5AiE">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="43" data-seconds="1173">
+        <a class="episodio" href="https://www.youtube.com/watch?v=BIFDZuu31BY" target="_blank" rel="noopener" aria-labelledby="nome-BIFDZuu31BY ver-BIFDZuu31BY">
+          <img loading="lazy" src="Imagens/videos/BIFDZuu31BY.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-07-23">23/07/2025</time> · 19:33</small>
+          <h3 id="nome-BIFDZuu31BY">Meu cantinho de estudo no dia a dia</h3>
+          <p>Mostro minha mesa, as anotações na parede e o espaço em que estudo no dia a dia.</p>
+          <span id="ver-BIFDZuu31BY">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="45" data-seconds="789">
+        <a class="episodio" href="https://www.youtube.com/watch?v=JftEYcmdW1s" target="_blank" rel="noopener" aria-labelledby="nome-JftEYcmdW1s ver-JftEYcmdW1s">
+          <img loading="lazy" src="Imagens/videos/JftEYcmdW1s.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-07-13">13/07/2025</time> · 13:09</small>
+          <h3 id="nome-JftEYcmdW1s">Seja rebelde e descanse um pouco. Uma reflexão sobre estudar demais</h3>
+          <p>Descansar pode parecer um ato de rebeldia quando existe pressão para estudar o tempo inteiro. Falo sobre os limites dessa rotina.</p>
+          <span id="ver-JftEYcmdW1s">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="46" data-seconds="983">
+        <a class="episodio" href="https://www.youtube.com/watch?v=lNZ8kEpHfo4" target="_blank" rel="noopener" aria-labelledby="nome-lNZ8kEpHfo4 ver-lNZ8kEpHfo4">
+          <img loading="lazy" src="Imagens/videos/lNZ8kEpHfo4.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-07-02">02/07/2025</time> · 16:23</small>
+          <h3 id="nome-lNZ8kEpHfo4">A matemática nunca foi fácil</h3>
+          <p>Por que ter dificuldade com matemática não deveria nos surpreender? Uma conversa sobre o esforço envolvido em aprender.</p>
+          <span id="ver-lNZ8kEpHfo4">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="48" data-seconds="1372">
+        <a class="episodio" href="https://www.youtube.com/watch?v=5cCRg6PvPwQ" target="_blank" rel="noopener" aria-labelledby="nome-5cCRg6PvPwQ ver-5cCRg6PvPwQ">
+          <img loading="lazy" src="Imagens/videos/5cCRg6PvPwQ.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-17">17/06/2025</time> · 22:52</small>
+          <h3 id="nome-5cCRg6PvPwQ">Falando coisas sobre saúde mental na pós</h3>
+          <p>Uma conversa sobre saúde mental e as pressões que acompanham a rotina da pós-graduação.</p>
+          <span id="ver-5cCRg6PvPwQ">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="49" data-seconds="181">
+        <a class="episodio" href="https://www.youtube.com/watch?v=YihfBJeRSnQ" target="_blank" rel="noopener" aria-labelledby="nome-YihfBJeRSnQ ver-YihfBJeRSnQ">
+          <img loading="lazy" src="Imagens/videos/YihfBJeRSnQ.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-16">16/06/2025</time> · 3:01</small>
+          <h3 id="nome-YihfBJeRSnQ">3 dicas valiosas para passar nas matérias de matemática</h3>
+          <p>Reúno três sugestões para quem está tentando acompanhar as disciplinas de matemática e se preparar para as avaliações.</p>
+          <span id="ver-YihfBJeRSnQ">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="50" data-seconds="550">
+        <a class="episodio" href="https://www.youtube.com/watch?v=5UGsjl7sa58" target="_blank" rel="noopener" aria-labelledby="nome-5UGsjl7sa58 ver-5UGsjl7sa58">
+          <img loading="lazy" src="Imagens/videos/5UGsjl7sa58.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-12">12/06/2025</time> · 9:10</small>
+          <h3 id="nome-5UGsjl7sa58">Se você não entendeu, volte e entenda DE VERDADE</h3>
+          <p>Quando uma etapa da explicação fica confusa, vale voltar a ela antes de seguir para a próxima conta.</p>
+          <span id="ver-5UGsjl7sa58">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="51" data-seconds="81">
+        <a class="episodio" href="https://www.youtube.com/watch?v=_M4fDmSN9ok" target="_blank" rel="noopener" aria-labelledby="nome-_M4fDmSN9ok ver-_M4fDmSN9ok">
+          <img loading="lazy" src="Imagens/videos/_M4fDmSN9ok.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-12">12/06/2025</time> · 1:21</small>
+          <h3 id="nome-_M4fDmSN9ok">Dê meia volta e entenda o conceito</h3>
+          <p>Uma dica breve sobre reconhecer quando é hora de interromper um exercício e rever o conceito por trás dele.</p>
+          <span id="ver-_M4fDmSN9ok">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="58" data-seconds="75">
+        <a class="episodio" href="https://www.youtube.com/watch?v=6Gpf66mg28A" target="_blank" rel="noopener" aria-labelledby="nome-6Gpf66mg28A ver-6Gpf66mg28A">
+          <img loading="lazy" src="Imagens/videos/6Gpf66mg28A.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-03">03/06/2025</time> · 1:15</small>
+          <h3 id="nome-6Gpf66mg28A">Ser um aluno medíocre #vidaacadêmica</h3>
+          <p>Uma reflexão curta sobre o peso de se considerar um aluno medíocre.</p>
+          <span id="ver-6Gpf66mg28A">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="59" data-seconds="1107">
+        <a class="episodio" href="https://www.youtube.com/watch?v=aq3MsqwoMl8" target="_blank" rel="noopener" aria-labelledby="nome-aq3MsqwoMl8 ver-aq3MsqwoMl8">
+          <img loading="lazy" src="Imagens/videos/aq3MsqwoMl8.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-03">03/06/2025</time> · 18:27</small>
+          <h3 id="nome-aq3MsqwoMl8">Assista isso se você se achar um estudante medíocre</h3>
+          <p>Falo com quem anda questionando a própria capacidade como estudante e se medindo pelo desempenho acadêmico.</p>
+          <span id="ver-aq3MsqwoMl8">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="62" data-seconds="71">
+        <a class="episodio" href="https://www.youtube.com/watch?v=JH_WzPS7HWE" target="_blank" rel="noopener" aria-labelledby="nome-JH_WzPS7HWE ver-JH_WzPS7HWE">
+          <img loading="lazy" src="Imagens/videos/JH_WzPS7HWE.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-02">02/06/2025</time> · 1:11</small>
+          <h3 id="nome-JH_WzPS7HWE">Tá com dificuldade? Bem vindo ao clube</h3>
+          <p>Uma mensagem para quem encontra dificuldades nos estudos e acha que é a única pessoa passando por isso.</p>
+          <span id="ver-JH_WzPS7HWE">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="63" data-seconds="31">
+        <a class="episodio" href="https://www.youtube.com/watch?v=dxTPQkrH4l4" target="_blank" rel="noopener" aria-labelledby="nome-dxTPQkrH4l4 ver-dxTPQkrH4l4">
+          <img loading="lazy" src="Imagens/videos/dxTPQkrH4l4.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-06-01">01/06/2025</time> · 0:31</small>
+          <h3 id="nome-dxTPQkrH4l4">Se o professor deixou como exercício, algum motivo tem 👀</h3>
+          <p>Por que o professor deixa certos passos como exercício? Uma reflexão sobre a parte da aprendizagem que acontece ao tentar sozinho.</p>
+          <span id="ver-dxTPQkrH4l4">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="v" data-index="65" data-seconds="1011">
+        <a class="episodio" href="https://www.youtube.com/watch?v=GxoaPnZ2-r4" target="_blank" rel="noopener" aria-labelledby="nome-GxoaPnZ2-r4 ver-GxoaPnZ2-r4">
+          <img loading="lazy" src="Imagens/videos/GxoaPnZ2-r4.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-05-18">18/05/2025</time> · 16:51</small>
+          <h3 id="nome-GxoaPnZ2-r4">Não existe &quot;do zero ao avançado&quot; em Matemática!</h3>
+          <p>Questiono a promessa de aprender matemática em uma sequência única que vai do zero ao avançado.</p>
+          <span id="ver-GxoaPnZ2-r4">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <h2 data-tema="o">Outros tópicos</h2>
+      <article data-temas="o" data-index="1" data-seconds="1782">
+        <a class="episodio" href="https://www.youtube.com/watch?v=_WUdRqsoQhM" target="_blank" rel="noopener" aria-labelledby="nome-_WUdRqsoQhM ver-_WUdRqsoQhM">
+          <img loading="lazy" src="Imagens/videos/_WUdRqsoQhM.jpg" width="480" height="270" alt="">
+          <small><time datetime="2026-09-11">11/09/2026</time> · 29:42</small>
+          <h3 id="nome-_WUdRqsoQhM">Ressurgindo das cinzas: o quadro negro está de volta e precisa do seu apoio 🔥</h3>
+          <p>Conto por que decidi retomar o canal e como quem acompanha O quadro negro pode apoiar os próximos vídeos.</p>
+          <span id="ver-_WUdRqsoQhM">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="o" data-index="34" data-seconds="12">
+        <a class="episodio" href="https://www.youtube.com/watch?v=ZAn1ywr9otg" target="_blank" rel="noopener" aria-labelledby="nome-ZAn1ywr9otg ver-ZAn1ywr9otg">
+          <img loading="lazy" src="Imagens/videos/ZAn1ywr9otg.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-08-20">20/08/2025</time> · 0:12</small>
+          <h3 id="nome-ZAn1ywr9otg">Depressão bate igual PM 😅</h3>
+          <p>Um vídeo curto que recorre ao humor para falar sobre depressão.</p>
+          <span id="ver-ZAn1ywr9otg">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="o" data-index="36" data-seconds="9">
+        <a class="episodio" href="https://www.youtube.com/watch?v=qXQZYQjDztk" target="_blank" rel="noopener" aria-labelledby="nome-qXQZYQjDztk ver-qXQZYQjDztk">
+          <img loading="lazy" src="Imagens/videos/qXQZYQjDztk.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-08-18">18/08/2025</time> · 0:09</small>
+          <h3 id="nome-qXQZYQjDztk">É complicado, parceiro</h3>
+          <p>Um comentário de poucos segundos em tom de humor sobre aqueles momentos em que só cabe dizer que está complicado.</p>
+          <span id="ver-qXQZYQjDztk">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="o" data-index="37" data-seconds="14">
+        <a class="episodio" href="https://www.youtube.com/watch?v=fGAbJ3gnUIY" target="_blank" rel="noopener" aria-labelledby="nome-fGAbJ3gnUIY ver-fGAbJ3gnUIY">
+          <img loading="lazy" src="Imagens/videos/fGAbJ3gnUIY.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-08-16">16/08/2025</time> · 0:14</small>
+          <h3 id="nome-fGAbJ3gnUIY">Quem concorda?</h3>
+          <p>Uma pausa com uma participação felina e uma pergunta para quem acompanha o canal.</p>
+          <span id="ver-fGAbJ3gnUIY">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+      <article data-temas="o" data-index="68" data-seconds="561">
+        <a class="episodio" href="https://www.youtube.com/watch?v=GeN4K0kEaXU" target="_blank" rel="noopener" aria-labelledby="nome-GeN4K0kEaXU ver-GeN4K0kEaXU">
+          <img loading="lazy" src="Imagens/videos/GeN4K0kEaXU.jpg" width="480" height="270" alt="">
+          <small><time datetime="2025-04-21">21/04/2025</time> · 9:21</small>
+          <h3 id="nome-GeN4K0kEaXU">Afinal, quem sou eu na fila do pão?</h3>
+          <p>Uma apresentação pessoal para quem quer conhecer melhor a pessoa por trás de O quadro negro.</p>
+          <span id="ver-GeN4K0kEaXU">Assistir no YouTube ↗</span>
+        </a>
+      </article>
+    </div>
   </main>
   <footer>
     <span>© Wendell Cunha</span>
