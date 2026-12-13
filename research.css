@@ -26,3 +26,17 @@
   .research > summary { grid-template-columns: 1.8rem 1fr 1rem; gap: .75rem; }
   .research strong { font-size: 1.28rem; }
 }
+.research summary small {
+  display: block;
+  margin-top: .55rem;
+  font-weight: 600;
+  color: var(--purple);
+  font-size: .875rem;
+}
+.disclosure {
+  margin: 1.5rem 0 .5rem;
+  padding-left: .8rem;
+  border-left: 2px solid var(--purple);
+  color: var(--muted);
+  font-size: .94rem;
+}
