@@ -6,6 +6,9 @@
   <title>Research | Wendell Cunha</title>
   <link rel="icon" href="Icones/favicon.ico">
   <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="research.css">
+  <script defer src="mathjax/tex-svg.js"></script>
+  <script defer src="research.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -29,7 +32,61 @@
   </aside>
   <main id="main" tabindex="-1">
     <h1>Research</h1>
-    <p>My recent subject Research is Representation theory of finite and compact groups and problems involves markov chains on grupos and abstract structures.</p>
+    <p>I am currently developing the results of my doctoral thesis on holomorphic foliations on higher-dimensional rationally connected varieties. In particular, we are working on projective threefolds.</p>
+    <h2>Research notes</h2>
+    <details class="research" id="birational-geometry">
+      <summary>
+        <svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 5L36 35M4 35L36 5M20 1V39M1 20H39"/></svg>
+        <span><strong>Birational geometry</strong>How can we replace a point with all the directions through it?</span>
+      </summary>
+      <article class="note" aria-label="Birational geometry">
+        <p>Imagine standing at the origin of the complex affine plane \(\mathbb{A}^2_{\mathbb C}\) with coordinates \((x,y)\). Every other point determines a unique line through you. What direction should we assign to the origin itself?</p>
+        <h3>A map with one missing value</h3>
+        <p>The direction map sends \((x,y)\) to \([x:y]\) in the projective line \(\mathbb P^1\). Along the line \(y=mx\), its value is constantly \([1:m]\) away from the origin. Different slopes give different limits, so the map cannot extend continuously across the origin.</p>
+        <p>Instead, let us keep track of a point and a direction at the same time. The closure of the graph of the direction map is the blow-up of the origin:</p>
+        <p>\[\widetilde X=\{((x,y),[u:v])\in\mathbb A^2_{\mathbb C}\times\mathbb P^1\mid xv=yu\}.\]</p>
+        <p>The projection \(\pi\) forgets the direction. Away from the origin we can recover it uniquely. Over the origin the equation becomes \(0=0\), so every direction is allowed. The exceptional divisor \(E=\pi^{-1}(0)\) is a whole projective line.</p>
+        <h3>Where do the lines go?</h3>
+        <p>In the chart \(u\ne 0\), write \(t=v/u\). The equation becomes \(y=xt\), so the projection and the exceptional divisor have particularly simple descriptions:</p>
+        <p>\[\pi(x,t)=(x,xt),\qquad E\cap\{u\ne 0\}=\{x=0\}.\]</p>
+        <p>For \(x\ne 0\), the line \(y=mx\) becomes \(t=m\). Taking its closure gives the strict transform. Two lines with different slopes now meet \(E\) at different points. The vertical line contributes the remaining direction \([0:1]\) in the other chart.</p>
+        <p>Two irreducible varieties are birational if they contain isomorphic dense open subsets. Here we can see exactly which subsets to take:</p>
+        <p>\[\widetilde X\setminus E\simeq\mathbb A^2_{\mathbb C}\setminus\{0\}.\]</p>
+        <p>The second projection to \(\mathbb P^1\) now records the direction everywhere. This is a first example of resolving the indeterminacy of a rational map.</p>
+        <a class="paper" href="notes/birational-geometry.pdf" lang="pt-BR" download="birational-geometry.pdf">versão em pdf <span aria-hidden="true">↓</span></a>
+        <details class="reader">
+          <summary>View PDF on this page</summary>
+          <iframe loading="lazy" title="Birational geometry PDF" src="notes/birational-geometry.pdf"></iframe>
+        </details>
+      </article>
+    </details>
+    <details class="research" id="holomorphic-foliations">
+      <summary>
+        <svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 13Q12 0 21 9T38 6M2 23Q12 10 21 19T38 16M2 33Q12 20 21 29T38 26"/></svg>
+        <span><strong>Holomorphic foliations</strong>When do holomorphic tangent directions fit together to form leaves?</span>
+      </summary>
+      <article class="note" aria-label="Holomorphic foliations">
+        <p>Picture a stack of parallel sheets. Each point lies on exactly one sheet, and moving along that sheet keeps its label fixed. A regular holomorphic foliation has this local description, with complex coordinates in place of real ones.</p>
+        <h3>From tangent spaces to leaves</h3>
+        <p>On a complex manifold \(X\), consider a holomorphic subbundle \(\mathcal F\subset T_X\) of rank \(r\). It prescribes an \(r\)-dimensional space of allowed velocities at each point. The holomorphic Frobenius theorem tells us when these spaces are tangent to local sheets: local holomorphic sections must be closed under the Lie bracket.</p>
+        <p>\[V,W\in\mathcal F(U)\quad\Longrightarrow\quad [V,W]\in\mathcal F(U).\]</p>
+        <p>In suitable local coordinates the sheets are given by fixing the last \(\dim X-r\) coordinates. The maximal connected integral manifolds obtained by continuing these sheets are the leaves.</p>
+        <h3>A threefold with two-dimensional leaves</h3>
+        <p>Take \(X=\mathbb P^1\times\mathbb P^2\) over \(\mathbb C\) and let \(p\) be projection onto the first factor. The tangent directions that keep the first coordinate fixed form a rank-two subbundle:</p>
+        <p>\[\mathcal F=\ker\!\left(dp:T_X\longrightarrow p^*T_{\mathbb P^1}\right).\]</p>
+        <p>In local coordinates \((s,z,w)\) with \(p(s,z,w)=s\), a vector field belongs to \(\mathcal F\) precisely when it annihilates \(s\). If two fields do so, their bracket does too:</p>
+        <p>\[[V,W](s)=V(W(s))-W(V(s))=0.\]</p>
+        <p>The leaves are the fibers \(\{s\}\times\mathbb P^2\). They are closed algebraic surfaces. Moreover, any two general points of \(X\) lie on a rational curve: take the graph of an isomorphism from \(\mathbb P^1\) to the line joining their second coordinates that matches the two pairs of coordinates.</p>
+        <h3>The algebraicity question</h3>
+        <p>Here the projection gives us algebraic leaves from the outset. Given only a regular foliation on a rationally connected projective threefold, what geometric conditions ensure that its leaves are algebraic? This is the passage from local differential equations to global geometry that interests me.</p>
+        <a class="paper" href="notes/holomorphic-foliations.pdf" lang="pt-BR" download="holomorphic-foliations.pdf">versão em pdf <span aria-hidden="true">↓</span></a>
+        <details class="reader">
+          <summary>View PDF on this page</summary>
+          <iframe loading="lazy" title="Holomorphic foliations PDF" src="notes/holomorphic-foliations.pdf"></iframe>
+        </details>
+      </article>
+    </details>
+    <h2>Other resources</h2>
     <ul>
                 <li><a href="https://math.stackexchange.com/questions/2246015/isomorphism-between-two-group-presentation" target="_blank" rel="noopener noreferrer">Representation theory</a></li>
                 <li><a href="https://pages.uoregon.edu/dlevin/MARKOV/markovmixing.pdf" target="_blank" rel="noopener noreferrer">Markov Chains and Random Walk on groups</a> </li>
