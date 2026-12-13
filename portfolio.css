@@ -51,30 +51,44 @@ a { color: var(--link); text-underline-offset: .2em; }
   align-items: center;
   justify-content: space-between;
   padding: 1rem 7%;
-  border-bottom: 1px solid var(--line);
-  background: var(--paper);
+  --ink: #fff;
+  --link: #faf6ff;
+  --purple: #e1bcff;
+  --line: #ffffff26;
+  --paper: #100e1b;
+  color: var(--ink);
+  background: linear-gradient(#060611b8, #060611c9),
+    #090913 url("Imagens/fundo-matematica.jpg") center 16% / cover;
+  text-shadow: 0 1px 4px #05040b;
   font: 500 1rem/1.5 var(--heading-font);
 }
-.site-navigation .site-name { font-size: 1.3rem; }
+.home .site-navigation {
+  position: relative;
+  z-index: 1;
+  height: 5rem;
+  margin-bottom: -5rem;
+  background: linear-gradient(#060611ee, #060611ab 65%, transparent);
+}
+.site-navigation .site-name { color: #eddbff; font-size: 1.3rem; }
 .desktop-menu { display: flex; gap: .5rem; }
 .site-name { display: inline-block; color: var(--ink); font-weight: 700; text-decoration: none; }
 
 .site-navigation nav a { padding: .55rem .65rem; border-radius: .3rem; text-decoration: none; }
 .site-navigation nav a:hover { text-decoration: underline; }
-.site-navigation [aria-current="page"] { background: #e6ece3; color: var(--ink); font-weight: 700; }
+.site-navigation [aria-current="page"] { background: #482f60; color: #f4e4ff; font-weight: 700; }
 .mobile-menu { display: none; }
 
 .home main { width: 100%; padding-top: 0; }
 #about { width: min(100% - 2rem, 47rem); margin: auto; }
 .hero {
-  min-height: max(31rem, 38vw);
+  min-height: calc(max(31rem, 38vw) + 5rem);
   display: grid;
   align-content: center;
   justify-items: start;
-  padding: 3rem 7%;
+  padding: 8rem 7% 3rem;
   background:
     linear-gradient(90deg, #080811fa, #080811cf 31%, transparent 61%),
-    #090913 url("Imagens/fundo-matematica.jpg") center 41% / cover no-repeat;
+    #090913 url("Imagens/fundo-matematica.jpg") center 39% / cover no-repeat;
   color: white;
 }
 .hero h1 { font-size: clamp(2.5rem, 5vw, 5.5rem); margin-bottom: .65rem; }
@@ -83,9 +97,9 @@ a { color: var(--link); text-underline-offset: .2em; }
 .hero .about-button { margin-top: 1.6rem; }
 @media (max-width: 48rem) {
   .hero {
-    min-height: clamp(32rem, 135vw, 43rem);
+    min-height: calc(clamp(32rem, 135vw, 43rem) + 4rem);
     align-content: end;
-    padding: 2rem 5%;
+    padding: 6rem 5% 2rem;
     background-image: linear-gradient(0deg, #080811 2%, #080811e8 30%, transparent 62%),
       url("Imagens/fundo-matematica.jpg");
     background-position: center 55%;
@@ -149,6 +163,13 @@ mjx-container[display="true"] { overflow-x: auto; }
     border: 0;
     border-bottom: 1px solid var(--line);
     overflow: visible;
+  }
+  .home .site-navigation {
+    position: sticky;
+    height: 4rem;
+    margin-bottom: -4rem;
+    background: #070711b8;
+    backdrop-filter: blur(2px);
   }
   .desktop-menu { display: none; }
   .mobile-menu { display: block; }
